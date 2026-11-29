@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-11-28T17:25:50.571Z",
+  "generatedAt": "2026-11-29T17:29:13.314Z",
   "niches": {
     "bebe": {
       "total": 142,
-      "stale": false,
+      "stale": true,
+      "staleSince": "2026-11-28T17:25:50.571Z",
       "sources": {
         "amazon": {
           "status": "BLOCKED",
@@ -16,7 +17,7 @@
               "message": "Amazon pediu verificação ou devolveu página de erro"
             }
           ],
-          "stale": 142,
+          "stale": 0,
           "tagged": 0
         },
         "mercadolivre": {
@@ -65,7 +66,8 @@
     },
     "beleza": {
       "total": 126,
-      "stale": false,
+      "stale": true,
+      "staleSince": "2026-11-28T17:25:50.571Z",
       "sources": {
         "amazon": {
           "status": "BLOCKED",
@@ -78,7 +80,7 @@
               "message": "Amazon pediu verificação ou devolveu página de erro"
             }
           ],
-          "stale": 126,
+          "stale": 0,
           "tagged": 0
         },
         "mercadolivre": {
