@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-02T06:42:58.911Z",
+  "generatedAt": "2026-12-03T11:04:08.551Z",
   "niches": {
     "bebe": {
-      "total": 146,
+      "total": 147,
       "stale": false,
       "sources": {
         "amazon": {
           "status": "OK",
-          "count": 146,
+          "count": 147,
           "queries": 13,
           "errors": [],
           "stale": 0,
