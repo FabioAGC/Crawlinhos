@@ -1,13 +1,19 @@
 {
   "niche": "bebe",
-  "generatedAt": "2026-12-14T00:39:23.994Z",
+  "generatedAt": "2026-12-15T06:17:55.498Z",
   "sources": {
     "amazon": {
-      "status": "OK",
-      "count": 148,
-      "queries": 13,
-      "errors": [],
-      "stale": 0,
+      "status": "BLOCKED",
+      "count": 12,
+      "queries": 1,
+      "errors": [
+        {
+          "query": "shampoo bebe",
+          "code": "BLOCKED",
+          "message": "Amazon pediu verificação ou devolveu página de erro"
+        }
+      ],
+      "stale": 139,
       "tagged": 0
     },
     "mercadolivre": {
@@ -77,32 +83,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 87
-    },
-    {
-      "id": "amazon:B07D2FKWBT",
-      "niche": "bebe",
-      "cat": "higiene",
-      "source": "amazon",
-      "store": "Amazon",
-      "title": "Sabonete Líquido Johnson's Baby Recém-Nascidos, 200ml",
-      "price": 17.99,
-      "listPrice": 34.49,
-      "pixPrice": false,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/61p36wKIh6L._AC_SL500_.jpg",
-      "url": "https://www.amazon.com.br/dp/B07D2FKWBT",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B07D2FKWBT",
-      "affiliateTagged": false,
-      "rating": 4.9,
-      "reviews": 18200,
-      "sold": null,
-      "age": "0+",
-      "firstSeen": "2026-11-10",
-      "isNew": false,
-      "priceDropped": false,
-      "lowestSeen": false,
-      "score": 83
+      "score": 87,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B07DHRPTPB",
@@ -127,7 +110,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 82
+      "score": 82,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B00F5NZ34K",
@@ -151,8 +136,10 @@
       "firstSeen": "2026-11-10",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 81
+      "lowestSeen": false,
+      "score": 81,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0D6BXNRZQ",
@@ -186,10 +173,10 @@
       "source": "amazon",
       "store": "Amazon",
       "title": "Sabonete Líquido de Glicerina Johnson's Baby, Da Cabeça aos Pés, 400ml",
-      "price": 23.67,
+      "price": 22.02,
       "listPrice": 40.99,
       "pixPrice": false,
-      "discount": 42,
+      "discount": 46,
       "image": "https://m.media-amazon.com/images/I/41CGJiuDeKL._AC_SL500_.jpg",
       "url": "https://www.amazon.com.br/dp/B077BY84XX",
       "affiliateUrl": "https://www.amazon.com.br/dp/B077BY84XX",
@@ -200,9 +187,9 @@
       "age": null,
       "firstSeen": "2026-11-09",
       "isNew": false,
-      "priceDropped": false,
-      "lowestSeen": false,
-      "score": 77
+      "priceDropped": true,
+      "lowestSeen": true,
+      "score": 80
     },
     {
       "id": "amazon:B0D1DSFV8C",
@@ -211,10 +198,10 @@
       "source": "amazon",
       "store": "Amazon",
       "title": "Protex Baby Glicerina Natural Sabonete Líquido Refil, 800 ml",
-      "price": 21.99,
+      "price": 20.45,
       "listPrice": 44.36,
-      "pixPrice": false,
-      "discount": 50,
+      "pixPrice": true,
+      "discount": 54,
       "image": "https://m.media-amazon.com/images/I/71-lHhDtXwL._AC_SL500_.jpg",
       "url": "https://www.amazon.com.br/dp/B0D1DSFV8C",
       "affiliateUrl": "https://www.amazon.com.br/dp/B0D1DSFV8C",
@@ -225,9 +212,9 @@
       "age": null,
       "firstSeen": "2026-11-09",
       "isNew": false,
-      "priceDropped": false,
+      "priceDropped": true,
       "lowestSeen": true,
-      "score": 77
+      "score": 80
     },
     {
       "id": "amazon:B07DHR9LSK",
@@ -252,7 +239,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 76
+      "score": 76,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B07FN7VP5Y",
@@ -277,7 +266,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 75
+      "score": 75,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B07GC7TF7W",
@@ -301,8 +292,10 @@
       "firstSeen": "2026-11-10",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 75
+      "lowestSeen": false,
+      "score": 75,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0C9KGC9Y3",
@@ -327,7 +320,34 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 75
+      "score": 75,
+      "stale": true,
+      "staleSince": "2026-12-14"
+    },
+    {
+      "id": "amazon:B07D2FKWBT",
+      "niche": "bebe",
+      "cat": "higiene",
+      "source": "amazon",
+      "store": "Amazon",
+      "title": "Sabonete Líquido Johnson's Baby Recém-Nascidos, 200ml",
+      "price": 21.99,
+      "listPrice": 34.49,
+      "pixPrice": false,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/61p36wKIh6L._AC_SL500_.jpg",
+      "url": "https://www.amazon.com.br/dp/B07D2FKWBT",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B07D2FKWBT",
+      "affiliateTagged": false,
+      "rating": 4.9,
+      "reviews": 18200,
+      "sold": null,
+      "age": "0+",
+      "firstSeen": "2026-11-10",
+      "isNew": false,
+      "priceDropped": false,
+      "lowestSeen": false,
+      "score": 74
     },
     {
       "id": "amazon:B0CLHGKHV8",
@@ -377,7 +397,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 74
+      "score": 74,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B09ZLS7X53",
@@ -402,7 +424,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 73
+      "score": 73,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B099KXW911",
@@ -426,8 +450,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 73
+      "lowestSeen": false,
+      "score": 73,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B09ZNX93JK",
@@ -450,9 +476,11 @@
       "age": null,
       "firstSeen": "2026-11-09",
       "isNew": false,
-      "priceDropped": true,
+      "priceDropped": false,
       "lowestSeen": false,
-      "score": 73
+      "score": 73,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B08YMLCGFJ",
@@ -475,9 +503,11 @@
       "age": null,
       "firstSeen": "2026-11-09",
       "isNew": false,
-      "priceDropped": true,
+      "priceDropped": false,
       "lowestSeen": false,
-      "score": 73
+      "score": 73,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B07FSVQZYX",
@@ -502,7 +532,34 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 72
+      "score": 72,
+      "stale": true,
+      "staleSince": "2026-12-14"
+    },
+    {
+      "id": "amazon:B0CPTB83ZW",
+      "niche": "bebe",
+      "cat": "higiene",
+      "source": "amazon",
+      "store": "Amazon",
+      "title": "Pampers Sabonete Liquido Glicerina 400ml",
+      "price": 21.99,
+      "listPrice": 35.9,
+      "pixPrice": false,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/612MPCMzhxL._AC_SL500_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0CPTB83ZW",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CPTB83ZW",
+      "affiliateTagged": false,
+      "rating": 4.7,
+      "reviews": 3400,
+      "sold": null,
+      "age": null,
+      "firstSeen": "2026-11-12",
+      "isNew": false,
+      "priceDropped": false,
+      "lowestSeen": false,
+      "score": 70
     },
     {
       "id": "amazon:B0CNQ6X388",
@@ -527,7 +584,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 70
+      "score": 70,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B077C2D43T",
@@ -552,7 +611,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 70
+      "score": 70,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CZSCDB97",
@@ -577,7 +638,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 70
+      "score": 70,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B08LK15F8N",
@@ -602,6 +665,31 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": true,
+      "score": 69
+    },
+    {
+      "id": "amazon:B09LRZZYQD",
+      "niche": "bebe",
+      "cat": "higiene",
+      "source": "amazon",
+      "store": "Amazon",
+      "title": "Granado Sabonete Líquido Bebê, Lavanda, 500ml",
+      "price": 27.48,
+      "listPrice": 39,
+      "pixPrice": false,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/51EvV1U5LNL._AC_SL500_.jpg",
+      "url": "https://www.amazon.com.br/dp/B09LRZZYQD",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B09LRZZYQD",
+      "affiliateTagged": false,
+      "rating": 4.8,
+      "reviews": 37700,
+      "sold": null,
+      "age": null,
+      "firstSeen": "2026-11-09",
+      "isNew": false,
+      "priceDropped": false,
+      "lowestSeen": false,
       "score": 69
     },
     {
@@ -651,8 +739,10 @@
       "firstSeen": "2026-11-10",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 69
+      "lowestSeen": false,
+      "score": 69,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CRZC7GRL",
@@ -677,7 +767,34 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 68
+      "score": 68,
+      "stale": true,
+      "staleSince": "2026-12-14"
+    },
+    {
+      "id": "amazon:B0C9W3MZV2",
+      "niche": "bebe",
+      "cat": "higiene",
+      "source": "amazon",
+      "store": "Amazon",
+      "title": "Sabonete Nutritivo Johnson's Baby Derma Protect, 200ml",
+      "price": 37.79,
+      "listPrice": 53.99,
+      "pixPrice": false,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/4111H9SAD3L._AC_SL500_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0C9W3MZV2",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0C9W3MZV2",
+      "affiliateTagged": false,
+      "rating": 4.9,
+      "reviews": 4000,
+      "sold": null,
+      "age": null,
+      "firstSeen": "2026-12-04",
+      "isNew": false,
+      "priceDropped": false,
+      "lowestSeen": false,
+      "score": 67
     },
     {
       "id": "amazon:B099KTRZP7",
@@ -702,7 +819,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 67
+      "score": 67,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B07GQB93FT",
@@ -727,7 +846,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 67
+      "score": 67,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0B46YLBZQ",
@@ -751,8 +872,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 67
+      "lowestSeen": false,
+      "score": 67,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0979VS2JH",
@@ -777,7 +900,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 66
+      "score": 66,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B09VHK8KSZ",
@@ -801,8 +926,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 65
+      "lowestSeen": false,
+      "score": 65,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0DFG9CRST",
@@ -827,7 +954,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 64
+      "score": 64,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0C4VJ5DCQ",
@@ -852,7 +981,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 64
+      "score": 64,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0BVXB6SHF",
@@ -877,7 +1008,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 64
+      "score": 64,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B001EQBJ40",
@@ -901,8 +1034,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 63
+      "lowestSeen": false,
+      "score": 63,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B07FT23TCW",
@@ -927,7 +1062,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 63
+      "score": 63,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0BLVT9X7K",
@@ -951,8 +1088,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 63
+      "lowestSeen": false,
+      "score": 63,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0DBWKL6ZG",
@@ -977,7 +1116,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 62
+      "score": 62,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0G4B532KX",
@@ -1001,8 +1142,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 62
+      "lowestSeen": false,
+      "score": 62,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0G4B61ZJG",
@@ -1027,7 +1170,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 62
+      "score": 62,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0DMTK6XQJ",
@@ -1052,7 +1197,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 62
+      "score": 62,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0C6X3DT56",
@@ -1076,8 +1223,10 @@
       "firstSeen": "2026-11-12",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 61
+      "lowestSeen": false,
+      "score": 61,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0C5NQFRGB",
@@ -1102,7 +1251,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 61
+      "score": 61,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0BLJ8THSS",
@@ -1127,7 +1278,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 61
+      "score": 61,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B09BBDVPB1",
@@ -1152,7 +1305,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 60
+      "score": 60,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CGY62F23",
@@ -1177,7 +1332,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 60
+      "score": 60,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0C4MDRHF7",
@@ -1202,7 +1359,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 60
+      "score": 60,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B09WG3HDT7",
@@ -1227,7 +1386,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 60
+      "score": 60,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0C8PT9NBZ",
@@ -1252,7 +1413,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 59
+      "score": 59,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0FDQWFL5X",
@@ -1277,7 +1440,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 59
+      "score": 59,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B08287SRQ9",
@@ -1302,7 +1467,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 59
+      "score": 59,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B08GZBDWF4",
@@ -1311,7 +1478,7 @@
       "source": "amazon",
       "store": "Amazon",
       "title": "Sabonete Líquido de Glicerina Huggies Extra Suave 600 ml",
-      "price": 39.99,
+      "price": 40.09,
       "listPrice": 47.24,
       "pixPrice": false,
       "discount": 15,
@@ -1352,7 +1519,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 58
+      "score": 58,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B095R95SNW",
@@ -1377,7 +1546,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 58
+      "score": 58,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B09888TC4W",
@@ -1402,7 +1573,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 58
+      "score": 58,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B08MXTY3Z6",
@@ -1425,9 +1598,11 @@
       "age": null,
       "firstSeen": "2026-11-09",
       "isNew": false,
-      "priceDropped": true,
+      "priceDropped": false,
       "lowestSeen": false,
-      "score": 58
+      "score": 58,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0D49WV5MM",
@@ -1452,7 +1627,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 58
+      "score": 58,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0B3S9QWQY",
@@ -1477,7 +1654,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 57
+      "score": 57,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B083FL47DD",
@@ -1501,8 +1680,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 57
+      "lowestSeen": false,
+      "score": 57,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CXB47TR6",
@@ -1526,8 +1707,10 @@
       "firstSeen": "2026-11-19",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 57
+      "lowestSeen": false,
+      "score": 57,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CX9Z6Z4H",
@@ -1551,8 +1734,10 @@
       "firstSeen": "2026-11-24",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 57
+      "lowestSeen": false,
+      "score": 57,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CT91JSGF",
@@ -1577,7 +1762,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 57
+      "score": 57,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0BR51ZZY6",
@@ -1601,8 +1788,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 56
+      "lowestSeen": false,
+      "score": 56,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0BDT2JD8T",
@@ -1627,7 +1816,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 55
+      "score": 55,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B096KDKNNQ",
@@ -1652,7 +1843,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 55
+      "score": 55,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CW3S38NH",
@@ -1677,7 +1870,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 55
+      "score": 55,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B07FN1XPNW",
@@ -1702,7 +1897,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 54
+      "score": 54,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0975WWR2C",
@@ -1726,8 +1923,10 @@
       "firstSeen": "2026-11-16",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 54
+      "lowestSeen": false,
+      "score": 54,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B098F9S34C",
@@ -1751,8 +1950,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 54
+      "lowestSeen": false,
+      "score": 54,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0GR64RCQ1",
@@ -1774,35 +1975,12 @@
       "sold": null,
       "age": null,
       "firstSeen": "2026-12-13",
-      "isNew": true,
-      "priceDropped": false,
-      "lowestSeen": false,
-      "score": 54
-    },
-    {
-      "id": "amazon:B095D664HJ",
-      "niche": "bebe",
-      "cat": "higiene",
-      "source": "amazon",
-      "store": "Amazon",
-      "title": "Sabonete Líquido Bebê Glicerina 400ml – Baruel Baby",
-      "price": 18.99,
-      "listPrice": 22.69,
-      "pixPrice": false,
-      "discount": 16,
-      "image": "https://m.media-amazon.com/images/I/71YbbEVNxcL._AC_SL500_.jpg",
-      "url": "https://www.amazon.com.br/dp/B095D664HJ",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B095D664HJ",
-      "affiliateTagged": false,
-      "rating": 4.9,
-      "reviews": 1000,
-      "sold": null,
-      "age": null,
-      "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 53
+      "score": 54,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0C3FK76V3",
@@ -1827,7 +2005,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 53
+      "score": 53,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0B1W2M359",
@@ -1852,7 +2032,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 53
+      "score": 53,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B08PFDJCGJ",
@@ -1874,10 +2056,37 @@
       "sold": null,
       "age": null,
       "firstSeen": "2026-12-13",
-      "isNew": true,
+      "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 53
+      "score": 53,
+      "stale": true,
+      "staleSince": "2026-12-14"
+    },
+    {
+      "id": "amazon:B095D664HJ",
+      "niche": "bebe",
+      "cat": "higiene",
+      "source": "amazon",
+      "store": "Amazon",
+      "title": "Sabonete Líquido Bebê Glicerina 400ml – Baruel Baby",
+      "price": 18.99,
+      "listPrice": 22.69,
+      "pixPrice": false,
+      "discount": 16,
+      "image": "https://m.media-amazon.com/images/I/71YbbEVNxcL._AC_SL500_.jpg",
+      "url": "https://www.amazon.com.br/dp/B095D664HJ",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B095D664HJ",
+      "affiliateTagged": false,
+      "rating": 4.8,
+      "reviews": 1100,
+      "sold": null,
+      "age": null,
+      "firstSeen": "2026-11-09",
+      "isNew": false,
+      "priceDropped": false,
+      "lowestSeen": false,
+      "score": 52
     },
     {
       "id": "amazon:B09BDZDSWY",
@@ -1899,10 +2108,12 @@
       "sold": null,
       "age": null,
       "firstSeen": "2026-12-12",
-      "isNew": true,
+      "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 52
+      "score": 52,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B07MJ251Z8",
@@ -1927,7 +2138,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 51
+      "score": 51,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0C4M8S87B",
@@ -1952,7 +2165,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 51
+      "score": 51,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0GT28LLHL",
@@ -1977,7 +2192,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 50
+      "score": 50,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B084GXC855",
@@ -2001,8 +2218,10 @@
       "firstSeen": "2026-11-10",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 50
+      "lowestSeen": false,
+      "score": 50,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B083FL47DB",
@@ -2026,8 +2245,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 50
+      "lowestSeen": false,
+      "score": 50,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0C2Z63CMP",
@@ -2051,8 +2272,10 @@
       "firstSeen": "2026-11-10",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 50
+      "lowestSeen": false,
+      "score": 50,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CJSNVRHH",
@@ -2076,8 +2299,10 @@
       "firstSeen": "2026-11-18",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 50
+      "lowestSeen": false,
+      "score": 50,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0B9959CWN",
@@ -2102,7 +2327,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 49
+      "score": 49,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0D8JW4PWS",
@@ -2127,7 +2354,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 47
+      "score": 47,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B07QNMHJ5G",
@@ -2152,7 +2381,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 47
+      "score": 47,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B07GFNVLR1",
@@ -2177,7 +2408,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 47
+      "score": 47,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B087XSV9K8",
@@ -2202,7 +2435,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 46
+      "score": 46,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CB6VTGQ9",
@@ -2227,7 +2462,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 46
+      "score": 46,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B07P5JCYBD",
@@ -2252,7 +2489,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 45
+      "score": 45,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0FXXLCNX7",
@@ -2277,7 +2516,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 45
+      "score": 45,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CWZCXYRV",
@@ -2302,7 +2543,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 44
+      "score": 44,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0DFMXNW7G",
@@ -2327,7 +2570,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 43
+      "score": 43,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B09WGG1579",
@@ -2352,7 +2597,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 43
+      "score": 43,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B077NN7DZP",
@@ -2377,7 +2624,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 42
+      "score": 42,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CWPB7QSJ",
@@ -2402,7 +2651,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 41
+      "score": 41,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0DH9DYX5Y",
@@ -2425,9 +2676,11 @@
       "age": "0+",
       "firstSeen": "2026-11-18",
       "isNew": false,
-      "priceDropped": true,
+      "priceDropped": false,
       "lowestSeen": false,
-      "score": 41
+      "score": 41,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0FD1YWXHT",
@@ -2451,8 +2704,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 41
+      "lowestSeen": false,
+      "score": 41,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CW3SRHT1",
@@ -2477,7 +2732,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 41
+      "score": 41,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CKPS6KW9",
@@ -2502,7 +2759,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 40
+      "score": 40,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CY2X8BVC",
@@ -2527,7 +2786,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 40
+      "score": 40,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CB6VTTFS",
@@ -2552,7 +2813,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 39
+      "score": 39,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B097NWL7W3",
@@ -2577,7 +2840,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 39
+      "score": 39,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B07DPFPQXF",
@@ -2602,7 +2867,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 38
+      "score": 38,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0DGZ2CBG2",
@@ -2626,8 +2893,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 38
+      "lowestSeen": false,
+      "score": 38,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0B3F6WV2C",
@@ -2651,8 +2920,10 @@
       "firstSeen": "2026-11-12",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 38
+      "lowestSeen": false,
+      "score": 38,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0D87RT31R",
@@ -2676,8 +2947,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 37
+      "lowestSeen": false,
+      "score": 37,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B082SH8HB6",
@@ -2702,7 +2975,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 37
+      "score": 37,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0FW5CX9ZM",
@@ -2727,7 +3002,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 36
+      "score": 36,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CKPQGQFY",
@@ -2751,8 +3028,10 @@
       "firstSeen": "2026-11-20",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 35
+      "lowestSeen": false,
+      "score": 35,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CKPQFYYL",
@@ -2777,7 +3056,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 35
+      "score": 35,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CKPSY26Y",
@@ -2802,7 +3083,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 35
+      "score": 35,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B084L6HK85",
@@ -2826,8 +3109,10 @@
       "firstSeen": "2026-11-19",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 35
+      "lowestSeen": false,
+      "score": 35,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B08KJK8456",
@@ -2852,7 +3137,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 35
+      "score": 35,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0G2N1F9TF",
@@ -2877,7 +3164,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 35
+      "score": 35,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0BY9P2FLX",
@@ -2902,7 +3191,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 35
+      "score": 35,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0DGMZ8XDT",
@@ -2926,8 +3217,10 @@
       "firstSeen": "2026-12-04",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 35
+      "lowestSeen": false,
+      "score": 35,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0GXGNFQ68",
@@ -2952,7 +3245,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 34
+      "score": 34,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0G5BG3TTF",
@@ -2977,7 +3272,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 33
+      "score": 33,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0FVV7PLG7",
@@ -3002,7 +3299,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 33
+      "score": 33,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0BLJ7W68P",
@@ -3027,7 +3326,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 33
+      "score": 33,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0H1YSQ73G",
@@ -3052,7 +3353,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 32
+      "score": 32,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0DS9SCJ84",
@@ -3077,7 +3380,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 32
+      "score": 32,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B07WGWNBBJ",
@@ -3102,7 +3407,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 31
+      "score": 31,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B07WFWMDHT",
@@ -3127,7 +3434,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 31
+      "score": 31,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0G867F9YC",
@@ -3152,7 +3461,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 31
+      "score": 31,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0GXR2JSZV",
@@ -3177,7 +3488,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 31
+      "score": 31,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0HK74V5GC",
@@ -3199,10 +3512,12 @@
       "sold": null,
       "age": null,
       "firstSeen": "2026-12-11",
-      "isNew": true,
+      "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 31
+      "score": 31,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CKPSSZ7S",
@@ -3227,7 +3542,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 30
+      "score": 30,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B07WMZ8NHH",
@@ -3252,7 +3569,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 30
+      "score": 30,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0H2N8BM1G",
@@ -3277,7 +3596,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 29
+      "score": 29,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0H3Q3HQKY",
@@ -3302,7 +3623,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 28
+      "score": 28,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0FRB3DB9B",
@@ -3327,7 +3650,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 27
+      "score": 27,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0FRB497V6",
@@ -3352,7 +3677,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 27
+      "score": 27,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0GVKKGVXT",
@@ -3377,7 +3704,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 26
+      "score": 26,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0FSF53L8K",
@@ -3402,7 +3731,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 24
+      "score": 24,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0FVTPXYKX",
@@ -3427,7 +3758,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 24
+      "score": 24,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0H1LMQXDT",
@@ -3452,7 +3785,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 24
+      "score": 24,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0FTMWYZX5",
@@ -3477,7 +3812,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 24
+      "score": 24,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0FG92F2XK",
@@ -3502,7 +3839,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 23
+      "score": 23,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0GDQGMSP3",
@@ -3527,7 +3866,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 22
+      "score": 22,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0G6FQFLXT",
@@ -3552,7 +3893,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 22
+      "score": 22,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0GMJHYHQQ",
@@ -3577,7 +3920,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 21
+      "score": 21,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0FZ71RM7V",
@@ -3602,7 +3947,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 15
+      "score": 15,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0HHSFWHML",
@@ -3624,10 +3971,12 @@
       "sold": null,
       "age": null,
       "firstSeen": "2026-12-13",
-      "isNew": true,
+      "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 14
+      "score": 14,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0CLM45YLF",
@@ -3652,7 +4001,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 13
+      "score": 13,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0HPCTYB4S",
@@ -3677,7 +4028,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 10
+      "score": 10,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0HN7XM2DS",
@@ -3702,7 +4055,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 8
+      "score": 8,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0HSMDW97L",
@@ -3727,7 +4082,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 8
+      "score": 8,
+      "stale": true,
+      "staleSince": "2026-12-14"
     },
     {
       "id": "amazon:B0HJF8Y5DT",
@@ -3752,7 +4109,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 8
+      "score": 8,
+      "stale": true,
+      "staleSince": "2026-12-14"
     }
   ]
 }
