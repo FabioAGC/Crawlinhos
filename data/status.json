@@ -1,22 +1,16 @@
 {
-  "generatedAt": "2026-12-15T06:17:55.498Z",
+  "generatedAt": "2026-12-16T04:11:20.833Z",
   "niches": {
     "bebe": {
-      "total": 151,
+      "total": 145,
       "stale": false,
       "sources": {
         "amazon": {
-          "status": "BLOCKED",
-          "count": 12,
-          "queries": 1,
-          "errors": [
-            {
-              "query": "shampoo bebe",
-              "code": "BLOCKED",
-              "message": "Amazon pediu verificação ou devolveu página de erro"
-            }
-          ],
-          "stale": 139,
+          "status": "OK",
+          "count": 145,
+          "queries": 13,
+          "errors": [],
+          "stale": 0,
           "tagged": 0
         },
         "mercadolivre": {
@@ -64,21 +58,15 @@
       }
     },
     "beleza": {
-      "total": 128,
+      "total": 127,
       "stale": false,
       "sources": {
         "amazon": {
-          "status": "BLOCKED",
-          "count": 0,
-          "queries": 0,
-          "errors": [
-            {
-              "query": "perfume feminino eau de parfum",
-              "code": "BLOCKED",
-              "message": "Amazon pediu verificação ou devolveu página de erro"
-            }
-          ],
-          "stale": 128,
+          "status": "OK",
+          "count": 127,
+          "queries": 11,
+          "errors": [],
+          "stale": 0,
           "tagged": 0
         },
         "mercadolivre": {
