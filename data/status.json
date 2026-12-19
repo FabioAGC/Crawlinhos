@@ -1,16 +1,22 @@
 {
-  "generatedAt": "2026-12-18T15:39:22.077Z",
+  "generatedAt": "2026-12-19T14:54:40.668Z",
   "niches": {
     "bebe": {
       "total": 146,
       "stale": false,
       "sources": {
         "amazon": {
-          "status": "OK",
-          "count": 146,
-          "queries": 13,
-          "errors": [],
-          "stale": 0,
+          "status": "BLOCKED",
+          "count": 0,
+          "queries": 0,
+          "errors": [
+            {
+              "query": "sabonete liquido bebe",
+              "code": "BLOCKED",
+              "message": "Amazon pediu verificação ou devolveu página de erro"
+            }
+          ],
+          "stale": 146,
           "tagged": 0
         },
         "mercadolivre": {
@@ -62,11 +68,17 @@
       "stale": false,
       "sources": {
         "amazon": {
-          "status": "OK",
-          "count": 129,
-          "queries": 11,
-          "errors": [],
-          "stale": 0,
+          "status": "BLOCKED",
+          "count": 0,
+          "queries": 0,
+          "errors": [
+            {
+              "query": "perfume feminino eau de parfum",
+              "code": "BLOCKED",
+              "message": "Amazon pediu verificação ou devolveu página de erro"
+            }
+          ],
+          "stale": 129,
           "tagged": 0
         },
         "mercadolivre": {

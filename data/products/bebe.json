@@ -1,13 +1,19 @@
 {
   "niche": "bebe",
-  "generatedAt": "2026-12-18T15:39:22.077Z",
+  "generatedAt": "2026-12-19T14:54:40.668Z",
   "sources": {
     "amazon": {
-      "status": "OK",
-      "count": 146,
-      "queries": 13,
-      "errors": [],
-      "stale": 0,
+      "status": "BLOCKED",
+      "count": 0,
+      "queries": 0,
+      "errors": [
+        {
+          "query": "sabonete liquido bebe",
+          "code": "BLOCKED",
+          "message": "Amazon pediu verificação ou devolveu página de erro"
+        }
+      ],
+      "stale": 146,
       "tagged": 0
     },
     "mercadolivre": {
@@ -77,7 +83,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 82
+      "score": 82,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0D6BXNRZQ",
@@ -101,8 +109,10 @@
       "firstSeen": "2026-12-03",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 81
+      "lowestSeen": false,
+      "score": 81,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B07D2FKWBT",
@@ -125,9 +135,11 @@
       "age": "0+",
       "firstSeen": "2026-11-10",
       "isNew": false,
-      "priceDropped": true,
+      "priceDropped": false,
       "lowestSeen": false,
-      "score": 81
+      "score": 81,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B077C2D43T",
@@ -152,7 +164,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 80
+      "score": 80,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0D1DSFV8C",
@@ -177,7 +191,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 77
+      "score": 77,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0C9KGC9Y3",
@@ -201,8 +217,10 @@
       "firstSeen": "2026-12-06",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 77
+      "lowestSeen": false,
+      "score": 77,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B077BY84XX",
@@ -225,9 +243,11 @@
       "age": null,
       "firstSeen": "2026-11-09",
       "isNew": false,
-      "priceDropped": true,
+      "priceDropped": false,
       "lowestSeen": false,
-      "score": 76
+      "score": 76,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B07DHR9LSK",
@@ -252,7 +272,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 76
+      "score": 76,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B09888TC4W",
@@ -276,8 +298,10 @@
       "firstSeen": "2026-11-30",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 76
+      "lowestSeen": false,
+      "score": 76,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B07FN7VP5Y",
@@ -302,7 +326,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 75
+      "score": 75,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CLHGKHV8",
@@ -326,8 +352,10 @@
       "firstSeen": "2026-11-11",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 74
+      "lowestSeen": false,
+      "score": 74,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B09ZLS7X53",
@@ -352,7 +380,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 74
+      "score": 74,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0B46YLBZQ",
@@ -375,9 +405,11 @@
       "age": null,
       "firstSeen": "2026-11-09",
       "isNew": false,
-      "priceDropped": true,
-      "lowestSeen": true,
-      "score": 73
+      "priceDropped": false,
+      "lowestSeen": false,
+      "score": 73,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B09ZNX93JK",
@@ -400,9 +432,11 @@
       "age": null,
       "firstSeen": "2026-11-09",
       "isNew": false,
-      "priceDropped": true,
+      "priceDropped": false,
       "lowestSeen": false,
-      "score": 73
+      "score": 73,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0DVTBWQ8Q",
@@ -427,7 +461,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 72
+      "score": 72,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B096KDKNNQ",
@@ -452,7 +488,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 72
+      "score": 72,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CNQ6X388",
@@ -477,7 +515,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 70
+      "score": 70,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B07DHRHZDR",
@@ -502,7 +542,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 70
+      "score": 70,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B095R9CKYR",
@@ -526,8 +568,10 @@
       "firstSeen": "2026-11-10",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 69
+      "lowestSeen": false,
+      "score": 69,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CRZC7GRL",
@@ -552,7 +596,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 68
+      "score": 68,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B08GZBDWF4",
@@ -575,9 +621,11 @@
       "age": null,
       "firstSeen": "2026-11-09",
       "isNew": false,
-      "priceDropped": true,
-      "lowestSeen": true,
-      "score": 67
+      "priceDropped": false,
+      "lowestSeen": false,
+      "score": 67,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0C9W3MZV2",
@@ -602,7 +650,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 67
+      "score": 67,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CPTB83ZW",
@@ -627,7 +677,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 67
+      "score": 67,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0781CTJF6",
@@ -652,7 +704,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 67
+      "score": 67,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B08MXTY3Z6",
@@ -675,9 +729,11 @@
       "age": null,
       "firstSeen": "2026-11-09",
       "isNew": false,
-      "priceDropped": true,
-      "lowestSeen": true,
-      "score": 67
+      "priceDropped": false,
+      "lowestSeen": false,
+      "score": 67,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0979VS2JH",
@@ -702,7 +758,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 66
+      "score": 66,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B098F9S34C",
@@ -725,9 +783,11 @@
       "age": null,
       "firstSeen": "2026-11-09",
       "isNew": false,
-      "priceDropped": true,
-      "lowestSeen": true,
-      "score": 66
+      "priceDropped": false,
+      "lowestSeen": false,
+      "score": 66,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B099KTRZP7",
@@ -752,7 +812,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 65
+      "score": 65,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0BFXKZQ2Y",
@@ -777,7 +839,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 65
+      "score": 65,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0DFG9CRST",
@@ -802,7 +866,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 65
+      "score": 65,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B07BZVNFSB",
@@ -827,7 +893,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 65
+      "score": 65,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CZSCDB97",
@@ -852,7 +920,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 65
+      "score": 65,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0DMTK6XQJ",
@@ -875,9 +945,11 @@
       "age": "0m+",
       "firstSeen": "2026-11-09",
       "isNew": false,
-      "priceDropped": true,
+      "priceDropped": false,
       "lowestSeen": false,
-      "score": 65
+      "score": 65,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B08LK15F8N",
@@ -902,7 +974,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 64
+      "score": 64,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B082L13YPQ",
@@ -927,7 +1001,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 64
+      "score": 64,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0FDQWFL5X",
@@ -951,8 +1027,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 64
+      "lowestSeen": false,
+      "score": 64,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0C4VJ5DCQ",
@@ -977,7 +1055,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 64
+      "score": 64,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B001EQBJ40",
@@ -1001,8 +1081,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 63
+      "lowestSeen": false,
+      "score": 63,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B07FT23TCW",
@@ -1027,7 +1109,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 63
+      "score": 63,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B099KTC5VJ",
@@ -1052,7 +1136,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 62
+      "score": 62,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0GW44JM3G",
@@ -1077,7 +1163,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 62
+      "score": 62,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B07X4GVF9H",
@@ -1101,8 +1189,10 @@
       "firstSeen": "2026-11-21",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 62
+      "lowestSeen": false,
+      "score": 62,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B07MJ251Z8",
@@ -1127,7 +1217,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 62
+      "score": 62,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0DGTQBP89",
@@ -1149,10 +1241,12 @@
       "sold": null,
       "age": "6m+",
       "firstSeen": "2026-12-16",
-      "isNew": true,
+      "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 62
+      "score": 62,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0C4MDRHF7",
@@ -1177,7 +1271,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 61
+      "score": 61,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B08287SRQ9",
@@ -1200,9 +1296,11 @@
       "age": null,
       "firstSeen": "2026-11-09",
       "isNew": false,
-      "priceDropped": true,
+      "priceDropped": false,
       "lowestSeen": false,
-      "score": 61
+      "score": 61,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0BLJ8THSS",
@@ -1227,7 +1325,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 61
+      "score": 61,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CGY62F23",
@@ -1252,7 +1352,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 60
+      "score": 60,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B095R95SNW",
@@ -1275,9 +1377,11 @@
       "age": null,
       "firstSeen": "2026-11-11",
       "isNew": false,
-      "priceDropped": true,
+      "priceDropped": false,
       "lowestSeen": false,
-      "score": 59
+      "score": 59,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B083FL47DD",
@@ -1301,8 +1405,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 57
+      "lowestSeen": false,
+      "score": 57,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B09WG3HDT7",
@@ -1327,7 +1433,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 57
+      "score": 57,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CW3S38NH",
@@ -1350,9 +1458,11 @@
       "age": null,
       "firstSeen": "2026-11-09",
       "isNew": false,
-      "priceDropped": true,
+      "priceDropped": false,
       "lowestSeen": false,
-      "score": 57
+      "score": 57,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CT91JSGF",
@@ -1377,7 +1487,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 57
+      "score": 57,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0G4B532KX",
@@ -1402,7 +1514,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 56
+      "score": 56,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B07QZ9GLS5",
@@ -1427,7 +1541,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 56
+      "score": 56,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0BDT2JD8T",
@@ -1452,7 +1568,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 55
+      "score": 55,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0GT28LLHL",
@@ -1475,9 +1593,11 @@
       "age": null,
       "firstSeen": "2026-11-11",
       "isNew": false,
-      "priceDropped": true,
-      "lowestSeen": true,
-      "score": 54
+      "priceDropped": false,
+      "lowestSeen": false,
+      "score": 54,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0B1W2M359",
@@ -1500,9 +1620,11 @@
       "age": null,
       "firstSeen": "2026-11-09",
       "isNew": false,
-      "priceDropped": true,
+      "priceDropped": false,
       "lowestSeen": false,
-      "score": 53
+      "score": 53,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0D9MVY9BV",
@@ -1527,7 +1649,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 53
+      "score": 53,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CX9YW695",
@@ -1552,7 +1676,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 53
+      "score": 53,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CLYLWXBZ",
@@ -1575,9 +1701,11 @@
       "age": null,
       "firstSeen": "2026-11-09",
       "isNew": false,
-      "priceDropped": true,
+      "priceDropped": false,
       "lowestSeen": false,
-      "score": 52
+      "score": 52,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B07FN1XPNW",
@@ -1602,7 +1730,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 52
+      "score": 52,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0BLVT9X7K",
@@ -1627,7 +1757,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 52
+      "score": 52,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B09BDZDSWY",
@@ -1652,7 +1784,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 52
+      "score": 52,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CXB47TR6",
@@ -1677,7 +1811,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 51
+      "score": 51,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0BVXB6SHF",
@@ -1702,7 +1838,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 51
+      "score": 51,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B095D664HJ",
@@ -1727,7 +1865,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 50
+      "score": 50,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B07P5JCYBD",
@@ -1750,9 +1890,11 @@
       "age": null,
       "firstSeen": "2026-11-24",
       "isNew": false,
-      "priceDropped": true,
+      "priceDropped": false,
       "lowestSeen": false,
-      "score": 50
+      "score": 50,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B083FL47DB",
@@ -1777,7 +1919,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 50
+      "score": 50,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0B9959CWN",
@@ -1802,7 +1946,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 49
+      "score": 49,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B097NXWLPS",
@@ -1826,8 +1972,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 49
+      "lowestSeen": false,
+      "score": 49,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B09VHK8KSZ",
@@ -1852,7 +2000,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 48
+      "score": 48,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0G5PPG1M9",
@@ -1877,7 +2027,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 48
+      "score": 48,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0B3S9QWQY",
@@ -1902,7 +2054,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 47
+      "score": 47,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B09BBDVPB1",
@@ -1927,7 +2081,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 47
+      "score": 47,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B07GFNVLR1",
@@ -1952,7 +2108,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 47
+      "score": 47,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B07QNMHJ5G",
@@ -1975,9 +2133,11 @@
       "age": null,
       "firstSeen": "2026-11-30",
       "isNew": false,
-      "priceDropped": true,
+      "priceDropped": false,
       "lowestSeen": false,
-      "score": 47
+      "score": 47,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B087XSV9K8",
@@ -2002,7 +2162,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 46
+      "score": 46,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CB6VTGQ9",
@@ -2027,7 +2189,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 46
+      "score": 46,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0C6X3DT56",
@@ -2052,7 +2216,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 45
+      "score": 45,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0FXXLCNX7",
@@ -2077,7 +2243,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 45
+      "score": 45,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B09TWXLR6B",
@@ -2102,7 +2270,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 43
+      "score": 43,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0F4G5NL2K",
@@ -2127,7 +2297,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 43
+      "score": 43,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0FW5CX9ZM",
@@ -2152,7 +2324,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 43
+      "score": 43,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0DFMXNW7G",
@@ -2177,7 +2351,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 43
+      "score": 43,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B09WGG1579",
@@ -2202,7 +2378,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 43
+      "score": 43,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0B25RTYX9",
@@ -2227,7 +2405,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 43
+      "score": 43,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B077NN7DZP",
@@ -2252,7 +2432,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 42
+      "score": 42,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CWPB7QSJ",
@@ -2276,8 +2458,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 41
+      "lowestSeen": false,
+      "score": 41,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0DH9DYX5Y",
@@ -2302,7 +2486,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 41
+      "score": 41,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CZPLVXS5",
@@ -2327,7 +2513,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 40
+      "score": 40,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CKPS6KW9",
@@ -2352,7 +2540,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 40
+      "score": 40,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0F4MN9HMG",
@@ -2377,7 +2567,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 39
+      "score": 39,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CB6VTTFS",
@@ -2402,7 +2594,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 39
+      "score": 39,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0975WWR2C",
@@ -2427,7 +2621,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 39
+      "score": 39,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CW3SRHT1",
@@ -2452,7 +2648,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 39
+      "score": 39,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B07DPFPQXF",
@@ -2477,7 +2675,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 38
+      "score": 38,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0C4M8S87B",
@@ -2502,7 +2702,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 38
+      "score": 38,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0C2Z63CMP",
@@ -2527,7 +2729,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 38
+      "score": 38,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0B3F6WV2C",
@@ -2551,8 +2755,10 @@
       "firstSeen": "2026-11-12",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 38
+      "lowestSeen": false,
+      "score": 38,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CY2WX6PY",
@@ -2575,9 +2781,11 @@
       "age": "6m+",
       "firstSeen": "2026-11-30",
       "isNew": false,
-      "priceDropped": true,
+      "priceDropped": false,
       "lowestSeen": false,
-      "score": 37
+      "score": 37,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0D87RT31R",
@@ -2601,8 +2809,10 @@
       "firstSeen": "2026-11-09",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 37
+      "lowestSeen": false,
+      "score": 37,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0C4M7G358",
@@ -2627,7 +2837,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 36
+      "score": 36,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0G3CNCDTB",
@@ -2652,7 +2864,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 36
+      "score": 36,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CKPQGQFY",
@@ -2676,8 +2890,10 @@
       "firstSeen": "2026-11-20",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 35
+      "lowestSeen": false,
+      "score": 35,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CKPSY26Y",
@@ -2702,7 +2918,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 35
+      "score": 35,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CKPQFYYL",
@@ -2727,7 +2945,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 35
+      "score": 35,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0G2N1F9TF",
@@ -2752,7 +2972,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 35
+      "score": 35,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0HJ6PLPXP",
@@ -2775,9 +2997,11 @@
       "age": null,
       "firstSeen": "2026-12-10",
       "isNew": false,
-      "priceDropped": true,
+      "priceDropped": false,
       "lowestSeen": false,
-      "score": 34
+      "score": 34,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0G5BG3TTF",
@@ -2800,9 +3024,11 @@
       "age": null,
       "firstSeen": "2026-11-09",
       "isNew": false,
-      "priceDropped": true,
+      "priceDropped": false,
       "lowestSeen": false,
-      "score": 33
+      "score": 33,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0FVV7PLG7",
@@ -2827,7 +3053,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 33
+      "score": 33,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0F2PQTFMQ",
@@ -2851,8 +3079,10 @@
       "firstSeen": "2026-11-12",
       "isNew": false,
       "priceDropped": false,
-      "lowestSeen": true,
-      "score": 33
+      "lowestSeen": false,
+      "score": 33,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0G5YMTCGK",
@@ -2874,10 +3104,12 @@
       "sold": null,
       "age": null,
       "firstSeen": "2026-12-18",
-      "isNew": true,
+      "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 33
+      "score": 33,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0BLJ7W68P",
@@ -2902,7 +3134,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 33
+      "score": 33,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0GXGNFQ68",
@@ -2927,7 +3161,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 33
+      "score": 33,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0DS9SCJ84",
@@ -2952,7 +3188,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 32
+      "score": 32,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0FG92822W",
@@ -2974,10 +3212,12 @@
       "sold": null,
       "age": "0m+",
       "firstSeen": "2026-12-18",
-      "isNew": true,
+      "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 32
+      "score": 32,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0GXR2JSZV",
@@ -3002,7 +3242,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 32
+      "score": 32,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B07WGWNBBJ",
@@ -3027,7 +3269,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 31
+      "score": 31,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B08XR1SNRM",
@@ -3052,7 +3296,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 31
+      "score": 31,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0CKPSSZ7S",
@@ -3077,7 +3323,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 30
+      "score": 30,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B07WMZ8NHH",
@@ -3102,7 +3350,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 30
+      "score": 30,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0DGMZ8XDT",
@@ -3127,7 +3377,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 29
+      "score": 29,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0H3Q3HQKY",
@@ -3152,7 +3404,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 28
+      "score": 28,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B084L6HK85",
@@ -3177,7 +3431,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 28
+      "score": 28,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0FRB3DB9B",
@@ -3202,7 +3458,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 27
+      "score": 27,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0FRB497V6",
@@ -3227,7 +3485,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 27
+      "score": 27,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0H1YSQ73G",
@@ -3252,7 +3512,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 25
+      "score": 25,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0FVTPXYKX",
@@ -3277,7 +3539,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 24
+      "score": 24,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0H1LMQXDT",
@@ -3302,7 +3566,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 24
+      "score": 24,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0FGLDDQ5N",
@@ -3324,10 +3590,12 @@
       "sold": null,
       "age": null,
       "firstSeen": "2026-12-16",
-      "isNew": true,
+      "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 24
+      "score": 24,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0FSF53L8K",
@@ -3352,7 +3620,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 23
+      "score": 23,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0FG92F2XK",
@@ -3377,7 +3647,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 23
+      "score": 23,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0H2ZQP3JR",
@@ -3400,9 +3672,11 @@
       "age": null,
       "firstSeen": "2026-11-09",
       "isNew": false,
-      "priceDropped": true,
-      "lowestSeen": true,
-      "score": 21
+      "priceDropped": false,
+      "lowestSeen": false,
+      "score": 21,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0HFBL4GQ3",
@@ -3424,10 +3698,12 @@
       "sold": null,
       "age": null,
       "firstSeen": "2026-12-17",
-      "isNew": true,
+      "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 21
+      "score": 21,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0GVKKGVXT",
@@ -3452,7 +3728,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 19
+      "score": 19,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0GDQJVJVN",
@@ -3477,7 +3755,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 17
+      "score": 17,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0FTMWYZX5",
@@ -3502,7 +3782,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 14
+      "score": 14,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0FWFZCHZF",
@@ -3527,7 +3809,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 12
+      "score": 12,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0HQRNNT2G",
@@ -3552,7 +3836,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 10
+      "score": 10,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0HSM4XLFG",
@@ -3574,10 +3860,12 @@
       "sold": null,
       "age": null,
       "firstSeen": "2026-12-18",
-      "isNew": true,
+      "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 10
+      "score": 10,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0HN7XM2DS",
@@ -3602,7 +3890,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 8
+      "score": 8,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0HQPFG4FC",
@@ -3627,7 +3917,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 8
+      "score": 8,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0HRW8N837",
@@ -3649,10 +3941,12 @@
       "sold": null,
       "age": null,
       "firstSeen": "2026-12-18",
-      "isNew": true,
+      "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 8
+      "score": 8,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0HR5W3SJN",
@@ -3677,7 +3971,9 @@
       "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 8
+      "score": 8,
+      "stale": true,
+      "staleSince": "2026-12-18"
     },
     {
       "id": "amazon:B0HRVQGG31",
@@ -3699,10 +3995,12 @@
       "sold": null,
       "age": null,
       "firstSeen": "2026-12-16",
-      "isNew": true,
+      "isNew": false,
       "priceDropped": false,
       "lowestSeen": false,
-      "score": 8
+      "score": 8,
+      "stale": true,
+      "staleSince": "2026-12-18"
     }
   ]
 }
