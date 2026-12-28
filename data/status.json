@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-27T15:56:36.474Z",
+  "generatedAt": "2026-12-28T19:52:17.286Z",
   "niches": {
     "bebe": {
-      "total": 146,
+      "total": 142,
       "stale": false,
       "sources": {
         "amazon": {
           "status": "OK",
-          "count": 146,
+          "count": 142,
           "queries": 13,
           "errors": [],
           "stale": 0,
@@ -58,12 +58,12 @@
       }
     },
     "beleza": {
-      "total": 127,
+      "total": 129,
       "stale": false,
       "sources": {
         "amazon": {
           "status": "OK",
-          "count": 127,
+          "count": 129,
           "queries": 11,
           "errors": [],
           "stale": 0,
