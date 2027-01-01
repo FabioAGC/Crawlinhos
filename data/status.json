@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:00:57.702Z",
+  "generatedAt": "2027-01-01T17:10:54.226Z",
   "niches": {
     "bebe": {
       "total": 143,
@@ -58,12 +58,12 @@
       }
     },
     "beleza": {
-      "total": 129,
+      "total": 128,
       "stale": false,
       "sources": {
         "amazon": {
           "status": "OK",
-          "count": 129,
+          "count": 128,
           "queries": 11,
           "errors": [],
           "stale": 0,
